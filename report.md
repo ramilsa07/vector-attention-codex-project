@@ -7,12 +7,11 @@
 - Сохранены идея и требования в Markdown.
 - Создан Vercel-ready static landing: `landing/index.html`.
 - GitHub plugin и Browser Use уже включены в глобальном Codex config.
-- HiggsField MCP подключён ранее; Context7 MCP ещё нужно подключить.
+- HiggsField MCP подключён ранее; Context7 MCP подключён в рамках 16-08.
 - Vercel CLI не установлен, деплой требует отдельного шага авторизации/токена.
 
 ## Осталось
 
-- Push проекта в GitHub.
 - Vercel deploy после установки/авторизации Vercel.
 
 ## 2026-05-07 — update 2
@@ -34,3 +33,11 @@
 - Добавлен `.gitignore`: локально развёрнутый кандидат `github-candidates/cloned/`, `node_modules`, `dist` и env-файлы не попадут в GitHub.
 - Browser Use plugin включён в Codex config. В текущей сессии отдельный browser tool не отдался, поэтому QA сценарий зафиксирован как HTTP-проверка локального лендинга; полноценную in-app browser проверку можно повторить после перезапуска Codex.
 - Supabase не подключался: для статического MVP без базы данных он сейчас не нужен.
+
+## 2026-05-07 — update 4
+
+- GitHub repo создан и проект залит: `https://github.com/ramilsa07/vector-attention-codex-project`.
+- Repo visibility: public, branch: `main`.
+- Commit: `bdb61a5 Initial Vector Attention Codex project`.
+- Создана Codex automation: `Vector Attention Landing QA`.
+- 16-08 можно сдавать как закрытую по критериям: Vercel публичная ссылка отложена до авторизации/токена, но Vercel-ready файлы подготовлены.

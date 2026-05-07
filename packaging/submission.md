@@ -4,6 +4,9 @@
 
 `/Users/ramilsaifullin/Documents/VKProjects/MyProjects/vector-attention-codex-project`
 
+GitHub:
+`https://github.com/ramilsa07/vector-attention-codex-project`
+
 ## Что сдаём
 
 - Codex Project folder с общей файловой директорией.
@@ -21,6 +24,7 @@
 - GitHub search: выполнен, таблица сохранена в `github-candidates/github-search.md`.
 - Найденный кандидат: `github-samples/task-dashboard`, локально развёрнут и проверен.
 - Supabase: сейчас не нужен, потому что MVP статический и без базы данных.
+- Codex automation: создана `Vector Attention Landing QA`.
 
 ## Vercel
 
