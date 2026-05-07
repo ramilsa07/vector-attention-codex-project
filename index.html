@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Вектор внимания — задачи без хаоса</title>
+    <meta
+      name="description"
+      content="Вектор внимания помогает инструкторам и руководителям видеть задачи, прогресс и ответственность в одном понятном рабочем процессе."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17212b;
+        --muted: #607080;
+        --line: #d9e0e7;
+        --paper: #f7f8f6;
+        --white: #ffffff;
+        --green: #2f9e68;
+        --blue: #2563eb;
+        --amber: #f2b84b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+
+      main {
+        min-height: 100vh;
+      }
+
+      .hero {
+        min-height: 92vh;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(320px, 480px);
+        gap: 48px;
+        align-items: center;
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 56px 0 40px;
+      }
+
+      .eyebrow {
+        color: var(--green);
+        font-weight: 700;
+        margin: 0 0 14px;
+      }
+
+      h1 {
+        font-size: clamp(42px, 7vw, 88px);
+        line-height: 0.96;
+        margin: 0;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        font-size: 20px;
+        line-height: 1.5;
+        color: var(--muted);
+        max-width: 680px;
+        margin: 24px 0 32px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        min-height: 46px;
+        padding: 0 18px;
+        border-radius: 8px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--white);
+        text-decoration: none;
+        font-weight: 700;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--ink);
+      }
+
+      .phone {
+        background: #101820;
+        border-radius: 32px;
+        padding: 14px;
+        box-shadow: 0 24px 80px rgba(23, 33, 43, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .screen {
+        border-radius: 24px;
+        background: var(--white);
+        min-height: 620px;
+        padding: 22px;
+        overflow: hidden;
+      }
+
+      .screen-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 24px;
+      }
+
+      .app-title {
+        font-weight: 800;
+      }
+
+      .status {
+        color: var(--green);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .task {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 16px;
+        margin-bottom: 12px;
+        background: #fbfcfd;
+      }
+
+      .task.done {
+        border-color: rgba(47, 158, 104, 0.35);
+        background: #effaf4;
+      }
+
+      .task strong {
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      .task span {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      .metric {
+        border-radius: 8px;
+        padding: 14px;
+        background: #eef4ff;
+      }
+
+      .metric:nth-child(2) {
+        background: #effaf4;
+      }
+
+      .metric:nth-child(3) {
+        background: #fff7e5;
+      }
+
+      .metric b {
+        display: block;
+        font-size: 22px;
+      }
+
+      .metric small {
+        color: var(--muted);
+      }
+
+      .band {
+        background: var(--white);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .grid {
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 56px 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .item h2 {
+        margin: 0 0 10px;
+        font-size: 22px;
+      }
+
+      .item p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      @media (max-width: 860px) {
+        .hero,
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          min-height: auto;
+        }
+
+        .screen {
+          min-height: 520px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Вектор внимания</p>
+          <h1>Задачи без хаоса для команды на линии</h1>
+          <p class="lead">
+            Инструктор видит план в телефоне, руководитель видит прогресс, клиент получает спокойный сервис.
+            Когда у каждого есть следующий шаг, работа становится предсказуемой.
+          </p>
+          <div class="actions">
+            <a class="button" href="#workflow">Показать сценарий</a>
+            <a class="button secondary" href="#result">Что получает руководитель</a>
+          </div>
+        </div>
+
+        <div class="phone" aria-label="Интерфейс Вектор внимания">
+          <div class="screen">
+            <div class="screen-top">
+              <div class="app-title">Вектор внимания</div>
+              <div class="status">Урок активен</div>
+            </div>
+            <div class="task done">
+              <strong>Проверить Tesla перед занятием</strong>
+              <span>Готово · чек-лист закрыт</span>
+            </div>
+            <div class="task">
+              <strong>Провести маршрут по городу</strong>
+              <span>Следующий шаг · 45 минут</span>
+            </div>
+            <div class="task">
+              <strong>Отметить результат ученика</strong>
+              <span>После урока · отчёт руководителю</span>
+            </div>
+            <div class="metrics" id="result">
+              <div class="metric"><b>92%</b><small>задач вовремя</small></div>
+              <div class="metric"><b>0</b><small>потерянных шагов</small></div>
+              <div class="metric"><b>1</b><small>понятный план</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="workflow">
+        <div class="grid">
+          <div class="item">
+            <h2>Инструктор спокоен</h2>
+            <p>Он не держит всё в голове: телефон показывает задачи, порядок и статус занятия.</p>
+          </div>
+          <div class="item">
+            <h2>Руководитель видит картину</h2>
+            <p>Прогресс понятен без лишних звонков, ручных отчётов и вечернего сбора статусов.</p>
+          </div>
+          <div class="item">
+            <h2>Клиент чувствует порядок</h2>
+            <p>Занятие проходит профессионально: инструктор готов, маршрут понятен, результат зафиксирован.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

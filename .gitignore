@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+.env
+.env.*
+
+# Local GitHub candidates are cloned for research only.
+github-candidates/cloned/
+
+# Local runtime logs.
+*.log
